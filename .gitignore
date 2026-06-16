@@ -1,5 +1,5 @@
 # Python Cache
-__pycache__/
+__pycache__
 *.py[cod]
 *$py.class
 
@@ -10,7 +10,7 @@ ENV/
 .venv/
 
 # VS Code
-.vscode/
+.vscode
 
 # Jupyter Notebook Checkpoints
 .ipynb_checkpoints/
